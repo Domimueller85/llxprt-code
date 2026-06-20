@@ -34,7 +34,7 @@
     "@opentelemetry/exporter-trace-otlp-grpc": "^0.203.0",
     "@opentelemetry/exporter-trace-otlp-http": "^0.203.0",
     "@opentelemetry/instrumentation-http": "^0.203.0",
-    "@opentelemetry/sdk-node": "^0.203.0",
+    "@opentelemetry/sdk-node": "^0.219.0",
     "@types/glob": "^8.1.0",
     "@types/html-to-text": "^9.0.4",
     "@xterm/headless": "5.5.0",
@@ -42,14 +42,14 @@
     "ajv-formats": "^3.0.0",
     "chardet": "^2.1.0",
     "debug": "^4.3.4",
-    "diff": "^7.0.0",
+    "diff": "^9.0.0",
     "dotenv": "^17.1.0",
     "execa": "^9.6.0",
     "fast-levenshtein": "^2.0.6",
-    "fast-uri": "^3.0.6",
+    "fast-uri": "^4.0.0",
     "fdir": "^6.4.6",
     "fzf": "^0.5.2",
-    "glob": "^10.4.5",
+    "glob": "^13.0.6",
     "google-auth-library": "^9.11.0",
     "html-to-text": "^9.0.5",
     "https-proxy-agent": "^7.0.6",
@@ -64,7 +64,7 @@
     "shell-quote": "^1.8.3",
     "simple-git": "^3.28.0",
     "strip-ansi": "^7.1.0",
-    "undici": "^7.10.0",
+    "undici": "^8.5.0",
     "ws": "^8.18.0"
   },
   "optionalDependencies": {
@@ -89,7 +89,7 @@
     "fast-check": "^4.2.0",
     "nock": "^14.0.10",
     "typescript": "^5.3.3",
-    "vitest": "^3.1.1"
+    "vitest": "^4.1.9"
   },
   "engines": {
     "node": ">=20"
